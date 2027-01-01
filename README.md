@@ -97,9 +97,12 @@ These recommendations identify possible areas for analysis; they are not finding
 
 ## Repository files
 
-- `Hospital_Patient_Analytics_Dashboard.pbix` — Power BI report
-- `Hospital_Patient_Analytics_Synthetic.csv` — synthetic source data
-- `Screenshots/` — report page previews
+## Repository Files
+
+- [Power BI Dashboard](HospitalEncounters.pbix)
+- [Synthetic Hospital Dataset](Hospital_Patient_Analytics_Synthetic.csv)
+- [Hospital Overview Screenshot](Screenshot%202026-12-31%20190717.png)
+- [Key Insights Screenshot](Screenshot%202026-12-31%20190732.png)
 
 ### How to open the report
 
