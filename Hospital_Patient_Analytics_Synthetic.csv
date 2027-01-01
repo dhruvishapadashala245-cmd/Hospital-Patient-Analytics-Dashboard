@@ -1,0 +1,501 @@
+﻿EncounterID,PatientID,Age,AgeGroup,Gender,AdmissionDate,DischargeDate,Department,AdmissionType,InsuranceType,LengthOfStayDays,TotalCostUSD,DischargeDisposition,ReturnWithin30Days
+E0001,P0177,79,65+,Male,2026-01-03,2026-01-11,General Medicine,Emergency,Medicare,8,7209.72,Home,0
+E0002,P0267,18,18–34,Female,2026-01-04,2026-01-06,Pulmonology,Elective,Medicaid,2,4317.21,Home,0
+E0003,P0079,56,50–64,Female,2026-01-05,2026-01-08,Cardiology,Urgent,Commercial,3,4889.94,Skilled Nursing Facility,0
+E0004,P0123,65,65+,Male,2026-01-05,2026-01-09,General Medicine,Emergency,Medicare,4,3773.58,Home Health,0
+E0005,P0261,49,35–49,Female,2026-01-06,2026-01-10,General Medicine,Emergency,Medicaid,4,3839.96,Rehabilitation,0
+E0006,P0305,45,35–49,Male,2026-01-08,2026-01-11,Cardiology,Urgent,Commercial,3,6134.78,Home,0
+E0007,P0019,63,50–64,Female,2026-01-09,2026-01-12,Cardiology,Emergency,Commercial,3,5890.97,Home,0
+E0008,P0040,44,35–49,Female,2026-01-09,2026-01-14,Neurology,Emergency,Medicaid,5,8319.90,Home,0
+E0009,P0182,29,18–34,Female,2026-01-09,2026-01-12,Neurology,Emergency,Medicare,3,7105.69,Skilled Nursing Facility,0
+E0010,P0302,22,18–34,Female,2026-01-09,2026-01-12,Neurology,Elective,Medicaid,3,4527.37,Home,0
+E0011,P0193,40,35–49,Male,2026-01-10,2026-01-17,General Medicine,Emergency,Medicare,7,8543.62,Home,0
+E0012,P0007,78,65+,Female,2026-01-11,2026-01-15,Cardiology,Emergency,Medicare,4,9158.55,Rehabilitation,0
+E0013,P0187,34,18–34,Male,2026-01-11,2026-01-17,General Medicine,Elective,Commercial,6,4876.88,Home,0
+E0014,P0047,54,50–64,Female,2026-01-12,2026-01-20,General Medicine,Elective,Commercial,8,11583.21,Home,0
+E0015,P0051,75,65+,Male,2026-01-12,2026-01-18,Cardiology,Emergency,Medicare,6,10815.56,Home,0
+E0016,P0383,67,65+,Male,2026-01-12,2026-01-16,Pulmonology,Urgent,Self-pay,4,7401.07,Home,0
+E0017,P0112,41,35–49,Male,2026-01-13,2026-01-18,Neurology,Elective,Commercial,5,11222.43,Home,0
+E0018,P0168,79,65+,Male,2026-01-13,2026-01-15,Cardiology,Elective,Self-pay,2,5429.88,Home Health,0
+E0019,P0024,28,18–34,Male,2026-01-14,2026-01-18,Orthopedics,Emergency,Self-pay,4,4993.18,Home Health,0
+E0020,P0263,28,18–34,Male,2026-01-15,2026-01-22,Cardiology,Elective,Self-pay,7,12723.36,Home,0
+E0021,P0398,62,50–64,Male,2026-01-15,2026-01-26,Cardiology,Emergency,Commercial,11,10055.95,Home,0
+E0022,P0044,65,65+,Female,2026-01-17,2026-01-23,Gastroenterology,Emergency,Commercial,6,5416.20,Home,0
+E0023,P0097,51,50–64,Female,2026-01-17,2026-01-19,General Medicine,Emergency,Medicare,2,4729.31,Home,0
+E0024,P0340,40,35–49,Female,2026-01-18,2026-01-22,General Medicine,Elective,Medicare,4,8396.28,Home,0
+E0025,P0358,54,50–64,Male,2026-01-18,2026-01-22,Orthopedics,Emergency,Medicaid,4,9199.43,Home,0
+E0026,P0045,30,18–34,Male,2026-01-19,2026-01-23,General Medicine,Emergency,Medicare,4,6364.94,Home,0
+E0027,P0393,66,65+,Female,2026-01-19,2026-01-24,General Medicine,Emergency,Medicare,5,9413.27,Rehabilitation,0
+E0028,P0004,34,18–34,Male,2026-01-20,2026-01-26,Cardiology,Urgent,Self-pay,6,11290.58,Home,0
+E0029,P0039,44,35–49,Female,2026-01-20,2026-01-22,General Medicine,Elective,Medicaid,2,4059.28,Home,0
+E0030,P0056,44,35–49,Female,2026-01-21,2026-01-26,Neurology,Emergency,Medicaid,5,6507.57,Home,0
+E0031,P0064,45,35–49,Male,2026-01-21,2026-01-23,Cardiology,Elective,Medicare,2,5189.78,Rehabilitation,0
+E0032,P0204,79,65+,Male,2026-01-23,2026-01-27,General Medicine,Emergency,Commercial,4,4886.25,Home,0
+E0033,P0280,21,18–34,Other/Not specified,2026-01-23,2026-01-27,General Medicine,Emergency,Commercial,4,8518.78,Home,0
+E0034,P0136,45,35–49,Female,2026-01-24,2026-02-05,Pulmonology,Emergency,Medicaid,12,10778.79,Home,0
+E0035,P0019,63,50–64,Female,2026-01-26,2026-01-29,Orthopedics,Emergency,Commercial,3,7205.39,Home,1
+E0036,P0153,49,35–49,Female,2026-01-26,2026-01-27,Pulmonology,Elective,Commercial,1,3785.99,Home,0
+E0037,P0039,44,35–49,Female,2026-01-27,2026-01-30,Cardiology,Elective,Medicaid,3,6638.83,Home Health,1
+E0038,P0326,46,35–49,Female,2026-01-27,2026-01-31,Gastroenterology,Elective,Commercial,4,8047.81,Home,0
+E0039,P0373,45,35–49,Male,2026-01-28,2026-02-04,General Medicine,Emergency,Medicaid,7,10947.08,Home,0
+E0040,P0406,20,18–34,Female,2026-01-28,2026-02-09,General Medicine,Emergency,Self-pay,12,9327.49,Home,0
+E0041,P0045,30,18–34,Male,2026-01-29,2026-01-30,Orthopedics,Urgent,Medicare,1,5006.64,Home,1
+E0042,P0234,70,65+,Female,2026-01-29,2026-02-06,Cardiology,Urgent,Medicaid,8,10418.94,Home Health,0
+E0043,P0377,73,65+,Female,2026-01-29,2026-02-02,General Medicine,Elective,Medicare,4,5382.39,Home,0
+E0044,P0027,52,50–64,Female,2026-01-31,2026-02-05,General Medicine,Emergency,Commercial,5,9793.42,Home,0
+E0045,P0379,58,50–64,Male,2026-01-31,2026-02-03,General Medicine,Emergency,Medicare,3,3696.43,Home,0
+E0046,P0047,54,50–64,Female,2026-02-01,2026-02-03,Orthopedics,Elective,Commercial,2,5679.81,Home,1
+E0047,P0041,38,35–49,Female,2026-02-02,2026-02-12,General Medicine,Elective,Medicare,10,19456.15,Skilled Nursing Facility,0
+E0048,P0046,73,65+,Male,2026-02-02,2026-02-08,Oncology,Elective,Commercial,6,11608.96,Home,0
+E0049,P0059,72,65+,Female,2026-02-02,2026-02-07,Cardiology,Urgent,Medicare,5,9195.85,Home,0
+E0050,P0222,59,50–64,Male,2026-02-02,2026-02-07,Pulmonology,Urgent,Commercial,5,6616.95,Rehabilitation,0
+E0051,P0007,78,65+,Female,2026-02-03,2026-02-07,Cardiology,Elective,Medicare,4,6947.61,Home,1
+E0052,P0024,28,18–34,Male,2026-02-03,2026-02-08,Orthopedics,Urgent,Self-pay,5,6422.16,Home,1
+E0053,P0344,60,50–64,Male,2026-02-03,2026-02-05,General Medicine,Elective,Medicare,2,4879.69,Rehabilitation,0
+E0054,P0385,34,18–34,Male,2026-02-03,2026-02-04,Cardiology,Emergency,Medicare,1,4684.12,Home Health,0
+E0055,P0040,44,35–49,Female,2026-02-04,2026-02-13,General Medicine,Emergency,Medicaid,9,15591.14,Home,1
+E0056,P0228,68,65+,Male,2026-02-05,2026-02-09,Gastroenterology,Emergency,Commercial,4,8405.78,Home,0
+E0057,P0008,27,18–34,Female,2026-02-07,2026-02-08,Orthopedics,Elective,Medicare,1,3622.41,Skilled Nursing Facility,0
+E0058,P0107,43,35–49,Male,2026-02-07,2026-02-10,Cardiology,Elective,Medicare,3,4651.26,Home,0
+E0059,P0242,90,65+,Male,2026-02-07,2026-02-13,General Medicine,Emergency,Commercial,6,5899.77,Home,0
+E0060,P0335,58,50–64,Male,2026-02-07,2026-02-14,Gastroenterology,Elective,Commercial,7,10145.63,Home,0
+E0061,P0114,69,65+,Male,2026-02-08,2026-02-15,General Medicine,Emergency,Medicaid,7,10065.71,Home,0
+E0062,P0138,36,35–49,Male,2026-02-08,2026-02-09,Gastroenterology,Elective,Commercial,1,2860.95,Home,0
+E0063,P0171,45,35–49,Female,2026-02-08,2026-02-09,Neurology,Emergency,Commercial,1,4010.76,Home,0
+E0064,P0238,66,65+,Male,2026-02-08,2026-02-20,Orthopedics,Urgent,Self-pay,12,9497.26,Home,0
+E0065,P0244,54,50–64,Female,2026-02-08,2026-02-10,Orthopedics,Emergency,Self-pay,2,4684.98,Home,0
+E0066,P0069,50,50–64,Male,2026-02-09,2026-02-11,Pulmonology,Urgent,Commercial,2,3738.55,Skilled Nursing Facility,0
+E0067,P0113,77,65+,Female,2026-02-11,2026-02-19,Pulmonology,Emergency,Medicaid,8,6173.81,Home,0
+E0068,P0044,65,65+,Female,2026-02-14,2026-02-21,General Medicine,Emergency,Commercial,7,7560.21,Home,1
+E0069,P0363,86,65+,Male,2026-02-14,2026-02-20,Pulmonology,Emergency,Medicare,6,9245.86,Home,0
+E0070,P0027,52,50–64,Female,2026-02-15,2026-02-27,Pulmonology,Emergency,Commercial,12,14139.75,Home,1
+E0071,P0049,50,50–64,Male,2026-02-15,2026-02-23,Orthopedics,Emergency,Medicare,8,9288.79,Skilled Nursing Facility,0
+E0072,P0128,72,65+,Female,2026-02-15,2026-02-22,Cardiology,Urgent,Medicare,7,13653.42,Home,0
+E0073,P0120,61,50–64,Female,2026-02-16,2026-02-21,General Medicine,Urgent,Commercial,5,8943.42,Home Health,0
+E0074,P0254,50,50–64,Male,2026-02-17,2026-02-24,General Medicine,Emergency,Commercial,7,12681.91,Home,0
+E0075,P0338,66,65+,Female,2026-02-18,2026-02-19,General Medicine,Urgent,Commercial,1,2975.30,Rehabilitation,0
+E0076,P0041,38,35–49,Female,2026-02-21,2026-02-26,General Medicine,Elective,Medicare,5,8062.44,Skilled Nursing Facility,1
+E0077,P0003,31,18–34,Female,2026-02-22,2026-02-26,General Medicine,Emergency,Commercial,4,8057.66,Home,0
+E0078,P0233,79,65+,Female,2026-02-22,2026-02-26,General Medicine,Emergency,Commercial,4,6224.12,Home,0
+E0079,P0309,75,65+,Female,2026-02-22,2026-03-01,Cardiology,Emergency,Commercial,7,7753.20,Home,0
+E0080,P0004,34,18–34,Male,2026-02-23,2026-03-05,Neurology,Emergency,Self-pay,10,12777.78,Home,1
+E0081,P0036,80,65+,Male,2026-02-23,2026-03-09,Pulmonology,Urgent,Commercial,14,27154.86,Home,0
+E0082,P0043,81,65+,Female,2026-02-23,2026-03-02,Neurology,Elective,Commercial,7,12017.30,Skilled Nursing Facility,0
+E0083,P0046,73,65+,Male,2026-02-23,2026-03-03,General Medicine,Urgent,Commercial,8,6335.53,Home,1
+E0084,P0389,59,50–64,Male,2026-02-23,2026-02-26,General Medicine,Elective,Medicare,3,3414.68,Home,0
+E0085,P0051,75,65+,Male,2026-02-25,2026-02-27,General Medicine,Emergency,Medicare,2,4416.58,Rehabilitation,0
+E0086,P0275,80,65+,Male,2026-02-25,2026-03-01,General Medicine,Emergency,Medicare,4,5802.30,Home,0
+E0087,P0079,56,50–64,Female,2026-02-26,2026-03-02,Cardiology,Emergency,Commercial,4,7981.31,Home,0
+E0088,P0183,66,65+,Male,2026-02-26,2026-03-02,Neurology,Elective,Medicare,4,8285.37,Rehabilitation,0
+E0089,P0003,31,18–34,Female,2026-02-27,2026-03-01,General Medicine,Emergency,Commercial,2,3710.19,Home,1
+E0090,P0162,40,35–49,Female,2026-02-27,2026-03-01,Orthopedics,Urgent,Medicare,2,5801.80,Home,0
+E0091,P0209,89,65+,Female,2026-02-27,2026-03-01,Pulmonology,Elective,Commercial,2,4957.60,Rehabilitation,0
+E0092,P0395,26,18–34,Male,2026-02-27,2026-03-02,General Medicine,Urgent,Commercial,3,3781.12,Skilled Nursing Facility,0
+E0093,P0049,50,50–64,Male,2026-03-01,2026-03-07,Neurology,Elective,Medicare,6,10565.63,Home,1
+E0094,P0029,65,65+,Female,2026-03-02,2026-03-04,Orthopedics,Emergency,Commercial,2,6314.58,Rehabilitation,0
+E0095,P0048,33,18–34,Female,2026-03-02,2026-03-06,Gastroenterology,Emergency,Commercial,4,6025.69,Home,0
+E0096,P0392,21,18–34,Male,2026-03-02,2026-03-06,General Medicine,Emergency,Medicaid,4,6253.97,Home,0
+E0097,P0021,57,50–64,Female,2026-03-03,2026-03-13,Orthopedics,Emergency,Self-pay,10,11663.41,Home,0
+E0098,P0196,21,18–34,Female,2026-03-05,2026-03-08,General Medicine,Elective,Medicare,3,5625.51,Skilled Nursing Facility,0
+E0099,P0282,84,65+,Male,2026-03-05,2026-03-11,Neurology,Emergency,Medicare,6,8114.41,Home,0
+E0100,P0285,85,65+,Female,2026-03-06,2026-03-08,Cardiology,Emergency,Commercial,2,4569.95,Home,0
+E0101,P0054,60,50–64,Male,2026-03-07,2026-03-11,Cardiology,Urgent,Commercial,4,5761.85,Home,0
+E0102,P0296,45,35–49,Male,2026-03-07,2026-03-09,General Medicine,Urgent,Medicaid,2,5078.38,Rehabilitation,0
+E0103,P0008,27,18–34,Female,2026-03-09,2026-03-12,Cardiology,Emergency,Medicare,3,5939.71,Skilled Nursing Facility,1
+E0104,P0104,87,65+,Female,2026-03-09,2026-03-13,Pulmonology,Elective,Commercial,4,8746.88,Home Health,0
+E0105,P0117,58,50–64,Female,2026-03-09,2026-03-15,General Medicine,Emergency,Medicare,6,4830.37,Home,0
+E0106,P0201,22,18–34,Female,2026-03-09,2026-03-14,Gastroenterology,Emergency,Commercial,5,9803.86,Home,0
+E0107,P0259,67,65+,Male,2026-03-09,2026-03-19,Cardiology,Urgent,Commercial,10,18032.37,Home Health,0
+E0108,P0300,88,65+,Female,2026-03-09,2026-03-14,Cardiology,Elective,Medicaid,5,7858.41,Home,0
+E0109,P0316,60,50–64,Female,2026-03-09,2026-03-12,Neurology,Urgent,Medicare,3,6269.41,Home,0
+E0110,P0015,65,65+,Male,2026-03-10,2026-03-13,Pulmonology,Emergency,Commercial,3,6932.51,Rehabilitation,0
+E0111,P0032,88,65+,Female,2026-03-10,2026-03-14,Orthopedics,Elective,Commercial,4,7273.68,Home,0
+E0112,P0062,36,35–49,Female,2026-03-10,2026-03-14,Cardiology,Urgent,Commercial,4,10170.33,Home,0
+E0113,P0133,85,65+,Male,2026-03-10,2026-03-16,General Medicine,Emergency,Medicare,6,10036.09,Home Health,0
+E0114,P0322,39,35–49,Female,2026-03-10,2026-03-12,Cardiology,Emergency,Medicare,2,5104.41,Home Health,0
+E0115,P0026,19,18–34,Male,2026-03-11,2026-03-18,General Medicine,Emergency,Self-pay,7,12314.33,Home Health,0
+E0116,P0064,45,35–49,Male,2026-03-12,2026-03-15,Cardiology,Urgent,Medicare,3,7831.88,Rehabilitation,0
+E0117,P0103,50,50–64,Female,2026-03-12,2026-03-22,Orthopedics,Urgent,Commercial,10,9046.21,Home,0
+E0118,P0404,88,65+,Male,2026-03-13,2026-03-19,Gastroenterology,Elective,Medicare,6,12027.08,Home,0
+E0119,P0043,81,65+,Female,2026-03-14,2026-03-19,General Medicine,Emergency,Commercial,5,7478.06,Rehabilitation,1
+E0120,P0255,52,50–64,Male,2026-03-15,2026-03-17,Gastroenterology,Elective,Commercial,2,4050.50,Home,0
+E0121,P0315,63,50–64,Female,2026-03-17,2026-03-23,General Medicine,Emergency,Medicaid,6,5177.66,Home,0
+E0122,P0357,72,65+,Female,2026-03-17,2026-03-22,Pulmonology,Emergency,Medicare,5,7225.05,Home,0
+E0123,P0068,20,18–34,Male,2026-03-18,2026-03-23,Orthopedics,Elective,Medicare,5,6682.91,Home,0
+E0124,P0221,74,65+,Male,2026-03-18,2026-03-24,Cardiology,Emergency,Commercial,6,12506.62,Skilled Nursing Facility,0
+E0125,P0110,75,65+,Male,2026-03-19,2026-03-25,Cardiology,Elective,Commercial,6,7704.51,Home,0
+E0126,P0180,79,65+,Female,2026-03-19,2026-03-25,General Medicine,Elective,Medicaid,6,10873.04,Rehabilitation,0
+E0127,P0237,55,50–64,Male,2026-03-19,2026-03-26,General Medicine,Emergency,Medicare,7,10934.08,Home,0
+E0128,P0258,74,65+,Male,2026-03-19,2026-03-23,Gastroenterology,Elective,Medicare,4,8688.07,Home Health,0
+E0129,P0369,28,18–34,Male,2026-03-19,2026-03-24,Gastroenterology,Urgent,Commercial,5,6645.52,Home,0
+E0130,P0026,19,18–34,Male,2026-03-21,2026-04-04,Pulmonology,Emergency,Self-pay,14,25178.38,Skilled Nursing Facility,1
+E0131,P0036,80,65+,Male,2026-03-21,2026-03-25,Pulmonology,Urgent,Commercial,4,5940.69,Home,1
+E0132,P0329,83,65+,Male,2026-03-21,2026-03-25,Orthopedics,Emergency,Medicaid,4,9779.60,Home,0
+E0133,P0013,70,65+,Male,2026-03-22,2026-03-25,Orthopedics,Emergency,Medicare,3,7383.97,Home,0
+E0134,P0071,83,65+,Female,2026-03-22,2026-03-25,Oncology,Emergency,Commercial,3,8559.29,Home,0
+E0135,P0032,88,65+,Female,2026-03-23,2026-03-27,Pulmonology,Urgent,Commercial,4,4636.74,Home,1
+E0136,P0048,33,18–34,Female,2026-03-23,2026-03-26,Gastroenterology,Emergency,Commercial,3,7049.02,Home,1
+E0137,P0215,56,50–64,Male,2026-03-23,2026-03-26,General Medicine,Urgent,Medicare,3,3684.79,Home,0
+E0138,P0376,37,35–49,Male,2026-03-23,2026-03-26,General Medicine,Emergency,Commercial,3,4438.99,Skilled Nursing Facility,0
+E0139,P0077,51,50–64,Female,2026-03-24,2026-03-28,Neurology,Urgent,Medicare,4,8606.38,Home,0
+E0140,P0414,69,65+,Male,2026-03-24,2026-03-28,Orthopedics,Emergency,Commercial,4,8485.36,Home,0
+E0141,P0067,53,50–64,Male,2026-03-25,2026-04-01,General Medicine,Elective,Commercial,7,11435.81,Rehabilitation,0
+E0142,P0224,86,65+,Female,2026-03-25,2026-03-27,Pulmonology,Elective,Medicaid,2,4826.52,Home,0
+E0143,P0029,65,65+,Female,2026-03-26,2026-03-28,Gastroenterology,Elective,Commercial,2,4904.00,Home,1
+E0144,P0131,74,65+,Female,2026-03-26,2026-03-30,General Medicine,Elective,Medicaid,4,5770.38,Rehabilitation,0
+E0145,P0356,54,50–64,Male,2026-03-26,2026-04-01,Pulmonology,Emergency,Medicare,6,6746.03,Home Health,0
+E0146,P0247,25,18–34,Male,2026-03-27,2026-03-29,Neurology,Emergency,Medicare,2,5468.81,Home,0
+E0147,P0021,57,50–64,Female,2026-03-29,2026-03-31,Gastroenterology,Emergency,Self-pay,2,4470.24,Home,1
+E0148,P0106,52,50–64,Male,2026-04-01,2026-04-05,General Medicine,Elective,Medicaid,4,5451.69,Home,0
+E0149,P0155,35,35–49,Male,2026-04-01,2026-04-02,Orthopedics,Urgent,Medicare,1,4610.43,Home,0
+E0150,P0208,51,50–64,Female,2026-04-01,2026-04-08,General Medicine,Elective,Commercial,7,11724.35,Home,0
+E0151,P0350,60,50–64,Female,2026-04-01,2026-04-03,Pulmonology,Urgent,Medicare,2,4676.22,Home,0
+E0152,P0015,65,65+,Male,2026-04-02,2026-04-06,Oncology,Emergency,Commercial,4,10623.89,Home,1
+E0153,P0059,72,65+,Female,2026-04-02,2026-04-05,Cardiology,Emergency,Medicare,3,5137.77,Home,0
+E0154,P0101,47,35–49,Female,2026-04-02,2026-04-10,Cardiology,Emergency,Medicare,8,12571.29,Skilled Nursing Facility,0
+E0155,P0142,21,18–34,Female,2026-04-04,2026-04-07,General Medicine,Urgent,Medicare,3,5870.82,Home,0
+E0156,P0066,86,65+,Female,2026-04-05,2026-04-10,Cardiology,Emergency,Commercial,5,6031.35,Home,0
+E0157,P0301,72,65+,Female,2026-04-05,2026-04-13,Cardiology,Elective,Medicare,8,12481.96,Home,0
+E0158,P0056,44,35–49,Female,2026-04-06,2026-04-09,Gastroenterology,Emergency,Medicaid,3,6577.20,Home,0
+E0159,P0281,74,65+,Male,2026-04-06,2026-04-11,Orthopedics,Urgent,Medicare,5,5945.68,Home,0
+E0160,P0081,30,18–34,Female,2026-04-07,2026-04-19,Gastroenterology,Emergency,Medicare,12,20685.12,Home,0
+E0161,P0286,41,35–49,Male,2026-04-07,2026-04-09,Cardiology,Urgent,Medicare,2,5667.46,Home,0
+E0162,P0018,20,18–34,Female,2026-04-08,2026-04-20,Neurology,Emergency,Commercial,12,17526.16,Home,0
+E0163,P0387,88,65+,Female,2026-04-09,2026-04-11,General Medicine,Elective,Commercial,2,4755.71,Home,0
+E0164,P0033,26,18–34,Male,2026-04-11,2026-04-15,Oncology,Emergency,Medicare,4,8165.79,Home,0
+E0165,P0289,31,18–34,Female,2026-04-12,2026-04-17,Cardiology,Urgent,Medicaid,5,9882.71,Skilled Nursing Facility,0
+E0166,P0069,50,50–64,Male,2026-04-13,2026-04-27,General Medicine,Elective,Commercial,14,11443.49,Home,0
+E0167,P0298,81,65+,Male,2026-04-13,2026-04-14,Cardiology,Elective,Medicare,1,4888.39,Rehabilitation,0
+E0168,P0075,49,35–49,Male,2026-04-14,2026-04-20,General Medicine,Elective,Medicaid,6,8259.18,Home,0
+E0169,P0013,70,65+,Male,2026-04-15,2026-04-23,Cardiology,Urgent,Medicare,8,8074.39,Rehabilitation,1
+E0170,P0053,40,35–49,Female,2026-04-16,2026-04-18,Pulmonology,Emergency,Medicare,2,5208.59,Skilled Nursing Facility,0
+E0171,P0186,54,50–64,Female,2026-04-16,2026-04-21,Pulmonology,Emergency,Medicare,5,5603.06,Home,0
+E0172,P0320,38,35–49,Female,2026-04-16,2026-04-20,Cardiology,Urgent,Commercial,4,7109.15,Home,0
+E0173,P0092,71,65+,Female,2026-04-19,2026-04-26,Oncology,Elective,Medicaid,7,7861.03,Home,0
+E0174,P0417,22,18–34,Male,2026-04-19,2026-04-23,General Medicine,Emergency,Commercial,4,7604.67,Rehabilitation,0
+E0175,P0009,61,50–64,Female,2026-04-20,2026-04-28,Orthopedics,Emergency,Medicare,8,11659.07,Home,0
+E0176,P0152,74,65+,Male,2026-04-20,2026-04-22,Neurology,Elective,Commercial,2,4477.24,Home,0
+E0177,P0002,51,50–64,Female,2026-04-21,2026-04-28,Neurology,Elective,Medicare,7,14592.59,Home,0
+E0178,P0018,20,18–34,Female,2026-04-21,2026-05-01,Neurology,Emergency,Commercial,10,17010.37,Skilled Nursing Facility,1
+E0179,P0085,54,50–64,Female,2026-04-21,2026-04-24,General Medicine,Elective,Commercial,3,5392.21,Rehabilitation,0
+E0180,P0017,44,35–49,Female,2026-04-22,2026-04-26,Gastroenterology,Emergency,Commercial,4,4006.84,Skilled Nursing Facility,0
+E0181,P0355,25,18–34,Male,2026-04-22,2026-04-25,Cardiology,Emergency,Commercial,3,7252.01,Home Health,0
+E0182,P0098,18,18–34,Male,2026-04-23,2026-04-26,Cardiology,Emergency,Commercial,3,6348.65,Home,0
+E0183,P0042,79,65+,Female,2026-04-24,2026-05-03,Orthopedics,Elective,Medicare,9,9721.71,Home,0
+E0184,P0091,38,35–49,Male,2026-04-24,2026-04-30,Pulmonology,Urgent,Medicaid,6,8297.38,Home,0
+E0185,P0274,48,35–49,Female,2026-04-24,2026-04-28,General Medicine,Urgent,Medicare,4,5186.66,Home Health,0
+E0186,P0380,33,18–34,Female,2026-04-24,2026-05-03,General Medicine,Urgent,Medicare,9,15869.98,Rehabilitation,0
+E0187,P0100,56,50–64,Female,2026-04-25,2026-04-26,Oncology,Emergency,Medicare,1,4798.26,Rehabilitation,0
+E0188,P0157,44,35–49,Male,2026-04-25,2026-04-28,General Medicine,Elective,Commercial,3,5529.58,Home,0
+E0189,P0297,47,35–49,Male,2026-04-26,2026-04-28,General Medicine,Elective,Commercial,2,3901.64,Home,0
+E0190,P0065,19,18–34,Female,2026-04-27,2026-05-01,General Medicine,Emergency,Commercial,4,4369.50,Skilled Nursing Facility,0
+E0191,P0057,47,35–49,Male,2026-04-28,2026-05-02,Oncology,Emergency,Medicare,4,9446.58,Home,0
+E0192,P0321,64,50–64,Female,2026-04-28,2026-05-03,General Medicine,Emergency,Commercial,5,4763.19,Home,0
+E0193,P0054,60,50–64,Male,2026-04-29,2026-05-10,General Medicine,Emergency,Commercial,11,18651.37,Home,0
+E0194,P0243,24,18–34,Male,2026-04-29,2026-05-04,General Medicine,Urgent,Medicare,5,7637.71,Home,0
+E0195,P0202,35,35–49,Female,2026-04-30,2026-05-01,Neurology,Urgent,Commercial,1,3670.00,Rehabilitation,0
+E0196,P0279,82,65+,Male,2026-04-30,2026-05-06,Cardiology,Elective,Medicare,6,11499.93,Home,0
+E0197,P0033,26,18–34,Male,2026-05-01,2026-05-05,Pulmonology,Emergency,Medicare,4,4961.95,Home,1
+E0198,P0397,85,65+,Male,2026-05-01,2026-05-04,General Medicine,Elective,Commercial,3,4960.22,Home Health,0
+E0199,P0412,24,18–34,Male,2026-05-01,2026-05-12,Oncology,Urgent,Commercial,11,23105.33,Rehabilitation,0
+E0200,P0077,51,50–64,Female,2026-05-02,2026-05-06,Oncology,Elective,Medicare,4,8432.37,Home,0
+E0201,P0163,34,18–34,Male,2026-05-05,2026-05-07,Orthopedics,Urgent,Commercial,2,5341.91,Home,0
+E0202,P0268,68,65+,Female,2026-05-05,2026-05-15,Neurology,Urgent,Medicare,10,8274.24,Rehabilitation,0
+E0203,P0292,53,50–64,Female,2026-05-05,2026-05-09,Neurology,Elective,Commercial,4,8826.06,Skilled Nursing Facility,0
+E0204,P0034,77,65+,Male,2026-05-06,2026-05-16,General Medicine,Urgent,Commercial,10,8363.22,Home,0
+E0205,P0341,57,50–64,Female,2026-05-06,2026-05-11,Cardiology,Emergency,Commercial,5,5611.24,Home,0
+E0206,P0006,75,65+,Male,2026-05-07,2026-05-13,Orthopedics,Urgent,Commercial,6,13232.91,Home Health,0
+E0207,P0307,68,65+,Male,2026-05-07,2026-05-16,Oncology,Emergency,Commercial,9,13993.17,Home,0
+E0208,P0361,27,18–34,Male,2026-05-09,2026-05-16,General Medicine,Emergency,Medicaid,7,7990.40,Home,0
+E0209,P0135,25,18–34,Female,2026-05-10,2026-05-12,General Medicine,Emergency,Medicare,2,3657.06,Home,0
+E0210,P0272,74,65+,Male,2026-05-10,2026-05-17,Cardiology,Elective,Medicare,7,13055.46,Home,0
+E0211,P0009,61,50–64,Female,2026-05-11,2026-05-16,General Medicine,Emergency,Medicare,5,8686.46,Rehabilitation,1
+E0212,P0067,53,50–64,Male,2026-05-11,2026-05-14,Gastroenterology,Emergency,Commercial,3,4721.01,Home,0
+E0213,P0127,57,50–64,Female,2026-05-11,2026-05-17,Pulmonology,Elective,Medicaid,6,11772.61,Home,0
+E0214,P0226,40,35–49,Male,2026-05-13,2026-05-16,Gastroenterology,Elective,Medicare,3,4699.39,Home,0
+E0215,P0042,79,65+,Female,2026-05-14,2026-05-17,Cardiology,Emergency,Medicare,3,5702.00,Home,1
+E0216,P0156,66,65+,Male,2026-05-14,2026-05-16,Cardiology,Elective,Commercial,2,4840.60,Home,0
+E0217,P0374,58,50–64,Female,2026-05-14,2026-05-16,General Medicine,Elective,Medicaid,2,4596.14,Skilled Nursing Facility,0
+E0218,P0020,59,50–64,Female,2026-05-15,2026-05-21,General Medicine,Emergency,Medicare,6,11221.22,Home,0
+E0219,P0203,90,65+,Female,2026-05-15,2026-05-23,Orthopedics,Emergency,Medicare,8,8608.01,Home,0
+E0220,P0012,72,65+,Male,2026-05-16,2026-05-18,Cardiology,Emergency,Commercial,2,5792.19,Rehabilitation,0
+E0221,P0088,25,18–34,Female,2026-05-16,2026-05-24,Gastroenterology,Elective,Medicaid,8,16076.81,Home,0
+E0222,P0413,80,65+,Female,2026-05-16,2026-05-20,General Medicine,Emergency,Commercial,4,6562.02,Home,0
+E0223,P0262,65,65+,Female,2026-05-17,2026-05-18,Orthopedics,Emergency,Commercial,1,4227.41,Home Health,0
+E0224,P0116,43,35–49,Female,2026-05-18,2026-05-21,Cardiology,Emergency,Commercial,3,7684.03,Home,0
+E0225,P0174,56,50–64,Male,2026-05-19,2026-05-23,Neurology,Elective,Commercial,4,7797.69,Home Health,0
+E0226,P0055,27,18–34,Female,2026-05-20,2026-05-27,General Medicine,Urgent,Medicare,7,13101.42,Home,0
+E0227,P0062,36,35–49,Female,2026-05-22,2026-05-24,General Medicine,Emergency,Commercial,2,3896.03,Skilled Nursing Facility,0
+E0228,P0408,35,35–49,Male,2026-05-22,2026-05-29,General Medicine,Elective,Medicare,7,6551.76,Home,0
+E0229,P0111,44,35–49,Male,2026-05-23,2026-06-02,Pulmonology,Urgent,Medicare,10,7529.67,Home,0
+E0230,P0017,44,35–49,Female,2026-05-24,2026-06-01,Orthopedics,Elective,Commercial,8,12209.89,Home Health,1
+E0231,P0038,77,65+,Male,2026-05-24,2026-05-27,General Medicine,Urgent,Medicare,3,5968.85,Skilled Nursing Facility,0
+E0232,P0241,27,18–34,Female,2026-05-25,2026-05-27,Neurology,Urgent,Self-pay,2,5800.47,Home,0
+E0233,P0337,90,65+,Male,2026-05-25,2026-05-30,General Medicine,Urgent,Commercial,5,6830.30,Home,0
+E0234,P0002,51,50–64,Female,2026-05-26,2026-05-30,General Medicine,Emergency,Medicare,4,4924.20,Home,1
+E0235,P0370,43,35–49,Male,2026-05-26,2026-06-01,Oncology,Elective,Medicare,6,14343.82,Home,0
+E0236,P0378,39,35–49,Male,2026-05-26,2026-05-30,Orthopedics,Emergency,Medicare,4,7843.94,Home,0
+E0237,P0012,72,65+,Male,2026-05-27,2026-05-31,Gastroenterology,Urgent,Commercial,4,4687.77,Home Health,1
+E0238,P0034,77,65+,Male,2026-05-27,2026-05-28,Oncology,Emergency,Commercial,1,4598.71,Rehabilitation,1
+E0239,P0134,87,65+,Male,2026-05-27,2026-06-01,Orthopedics,Elective,Commercial,5,6237.98,Home,0
+E0240,P0251,74,65+,Female,2026-05-27,2026-05-29,Orthopedics,Elective,Medicare,2,6081.14,Home,0
+E0241,P0071,83,65+,Female,2026-05-28,2026-05-31,General Medicine,Elective,Commercial,3,3279.15,Home,0
+E0242,P0229,44,35–49,Male,2026-05-28,2026-06-04,Gastroenterology,Elective,Commercial,7,12392.71,Rehabilitation,0
+E0243,P0070,39,35–49,Male,2026-05-29,2026-05-30,General Medicine,Emergency,Commercial,1,2337.85,Rehabilitation,0
+E0244,P0197,47,35–49,Male,2026-05-29,2026-06-02,Oncology,Urgent,Commercial,4,6596.33,Rehabilitation,0
+E0245,P0308,53,50–64,Male,2026-05-30,2026-06-09,General Medicine,Elective,Commercial,10,9329.19,Home,0
+E0246,P0010,77,65+,Female,2026-06-01,2026-06-05,Oncology,Emergency,Commercial,4,9334.04,Skilled Nursing Facility,0
+E0247,P0068,20,18–34,Male,2026-06-01,2026-06-06,Oncology,Elective,Medicare,5,12303.68,Home,0
+E0248,P0146,41,35–49,Male,2026-06-02,2026-06-16,Cardiology,Emergency,Commercial,14,23796.07,Home,0
+E0249,P0172,69,65+,Female,2026-06-02,2026-06-07,Gastroenterology,Elective,Self-pay,5,5062.28,Home,0
+E0250,P0396,72,65+,Female,2026-06-03,2026-06-06,Oncology,Emergency,Medicare,3,8986.22,Home,0
+E0251,P0143,21,18–34,Male,2026-06-04,2026-06-15,General Medicine,Urgent,Medicare,11,16112.64,Home,0
+E0252,P0038,77,65+,Male,2026-06-05,2026-06-19,Gastroenterology,Emergency,Medicare,14,13934.14,Skilled Nursing Facility,1
+E0253,P0052,76,65+,Female,2026-06-05,2026-06-11,Neurology,Elective,Medicaid,6,11553.78,Rehabilitation,0
+E0254,P0191,73,65+,Male,2026-06-06,2026-06-16,General Medicine,Elective,Medicare,10,14251.47,Home,0
+E0255,P0063,20,18–34,Male,2026-06-07,2026-06-14,Orthopedics,Elective,Medicaid,7,14989.19,Home,0
+E0256,P0154,48,35–49,Female,2026-06-07,2026-06-19,Cardiology,Emergency,Commercial,12,14088.62,Home,0
+E0257,P0066,86,65+,Female,2026-06-09,2026-06-12,Pulmonology,Emergency,Commercial,3,7266.85,Home,0
+E0258,P0336,24,18–34,Male,2026-06-10,2026-06-20,Cardiology,Elective,Commercial,10,15274.37,Home,0
+E0259,P0249,48,35–49,Male,2026-06-11,2026-06-17,Gastroenterology,Emergency,Medicare,6,5553.67,Home,0
+E0260,P0006,75,65+,Male,2026-06-12,2026-06-26,General Medicine,Elective,Commercial,14,11440.15,Home,1
+E0261,P0010,77,65+,Female,2026-06-12,2026-06-13,General Medicine,Elective,Commercial,1,2648.01,Skilled Nursing Facility,1
+E0262,P0140,81,65+,Female,2026-06-12,2026-06-20,General Medicine,Elective,Self-pay,8,8530.33,Home,0
+E0263,P0020,59,50–64,Female,2026-06-14,2026-06-28,Gastroenterology,Urgent,Medicare,14,14265.91,Home,1
+E0264,P0119,20,18–34,Male,2026-06-14,2026-06-17,General Medicine,Emergency,Medicare,3,3887.17,Home,0
+E0265,P0147,52,50–64,Male,2026-06-14,2026-06-20,Neurology,Elective,Medicaid,6,13243.53,Home Health,0
+E0266,P0175,29,18–34,Male,2026-06-15,2026-06-19,Cardiology,Elective,Medicaid,4,8353.39,Skilled Nursing Facility,0
+E0267,P0159,35,35–49,Female,2026-06-16,2026-06-21,Gastroenterology,Urgent,Medicare,5,8123.06,Rehabilitation,0
+E0268,P0028,27,18–34,Female,2026-06-17,2026-06-19,Neurology,Urgent,Medicare,2,4311.47,Home,0
+E0269,P0057,47,35–49,Male,2026-06-17,2026-06-22,Neurology,Elective,Medicare,5,10930.64,Rehabilitation,0
+E0270,P0105,34,18–34,Female,2026-06-17,2026-06-24,Cardiology,Elective,Commercial,7,11446.18,Skilled Nursing Facility,0
+E0271,P0129,23,18–34,Female,2026-06-17,2026-06-24,Oncology,Urgent,Self-pay,7,9015.61,Home,0
+E0272,P0371,32,18–34,Male,2026-06-18,2026-06-22,General Medicine,Elective,Medicaid,4,6975.06,Home,0
+E0273,P0073,78,65+,Male,2026-06-19,2026-06-22,Neurology,Elective,Medicaid,3,6354.42,Home,0
+E0274,P0349,43,35–49,Male,2026-06-19,2026-06-24,Cardiology,Emergency,Commercial,5,10384.89,Home,0
+E0275,P0016,55,50–64,Female,2026-06-20,2026-06-29,Gastroenterology,Elective,Commercial,9,14581.06,Rehabilitation,0
+E0276,P0075,49,35–49,Male,2026-06-20,2026-06-21,Pulmonology,Emergency,Medicaid,1,3404.39,Skilled Nursing Facility,0
+E0277,P0188,46,35–49,Male,2026-06-21,2026-06-28,Cardiology,Elective,Commercial,7,15475.49,Home,0
+E0278,P0328,38,35–49,Male,2026-06-21,2026-06-23,Neurology,Elective,Commercial,2,5136.39,Skilled Nursing Facility,0
+E0279,P0192,28,18–34,Female,2026-06-22,2026-06-24,General Medicine,Urgent,Medicare,2,3008.27,Home,0
+E0280,P0125,69,65+,Female,2026-06-23,2026-06-25,General Medicine,Emergency,Medicare,2,4347.47,Home,0
+E0281,P0145,44,35–49,Female,2026-06-23,2026-06-27,General Medicine,Elective,Commercial,4,3146.25,Home,0
+E0282,P0080,52,50–64,Female,2026-06-25,2026-07-09,Oncology,Emergency,Medicare,14,24350.09,Rehabilitation,0
+E0283,P0001,42,35–49,Male,2026-06-27,2026-07-06,Gastroenterology,Elective,Medicare,9,14892.12,Home,0
+E0284,P0294,51,50–64,Female,2026-06-28,2026-06-29,Cardiology,Elective,Medicaid,1,4100.04,Home Health,0
+E0285,P0334,82,65+,Male,2026-06-29,2026-07-03,General Medicine,Emergency,Commercial,4,6061.44,Home,0
+E0286,P0144,21,18–34,Female,2026-06-30,2026-07-10,Orthopedics,Elective,Commercial,10,19830.05,Home,0
+E0287,P0025,90,65+,Female,2026-07-01,2026-07-04,Pulmonology,Elective,Medicare,3,6461.33,Rehabilitation,0
+E0288,P0011,51,50–64,Male,2026-07-02,2026-07-14,Orthopedics,Urgent,Medicaid,12,18963.99,Home,0
+E0289,P0016,55,50–64,Female,2026-07-02,2026-07-07,Orthopedics,Elective,Commercial,5,6583.94,Home,1
+E0290,P0053,40,35–49,Female,2026-07-02,2026-07-08,General Medicine,Elective,Medicare,6,11886.54,Home,0
+E0291,P0126,32,18–34,Female,2026-07-03,2026-07-10,General Medicine,Emergency,Medicare,7,12839.74,Home,0
+E0292,P0028,27,18–34,Female,2026-07-04,2026-07-12,Gastroenterology,Elective,Medicare,8,9320.91,Home,1
+E0293,P0185,47,35–49,Female,2026-07-04,2026-07-06,Cardiology,Elective,Commercial,2,5052.30,Home,0
+E0294,P0269,56,50–64,Female,2026-07-04,2026-07-13,Cardiology,Elective,Medicare,9,16611.41,Home,0
+E0295,P0332,27,18–34,Male,2026-07-04,2026-07-07,Cardiology,Emergency,Commercial,3,8655.79,Home,0
+E0296,P0035,49,35–49,Male,2026-07-05,2026-07-08,General Medicine,Elective,Medicare,3,4081.12,Home,0
+E0297,P0037,79,65+,Male,2026-07-05,2026-07-09,Pulmonology,Emergency,Commercial,4,6629.69,Home,0
+E0298,P0076,34,18–34,Male,2026-07-05,2026-07-11,Orthopedics,Elective,Medicaid,6,12335.61,Home,0
+E0299,P0248,49,35–49,Female,2026-07-06,2026-07-11,General Medicine,Emergency,Medicare,5,6121.69,Home,0
+E0300,P0050,19,18–34,Female,2026-07-08,2026-07-13,Neurology,Emergency,Commercial,5,7924.22,Home Health,0
+E0301,P0382,87,65+,Female,2026-07-09,2026-07-14,Oncology,Emergency,Commercial,5,10781.27,Home Health,0
+E0302,P0001,42,35–49,Male,2026-07-10,2026-07-18,General Medicine,Elective,Medicare,8,11576.91,Home Health,1
+E0303,P0205,44,35–49,Male,2026-07-10,2026-07-12,General Medicine,Urgent,Medicaid,2,3052.76,Home,0
+E0304,P0367,21,18–34,Male,2026-07-10,2026-07-11,Pulmonology,Emergency,Commercial,1,2809.87,Home,0
+E0305,P0022,37,35–49,Female,2026-07-12,2026-07-18,Pulmonology,Elective,Medicaid,6,10000.27,Rehabilitation,0
+E0306,P0065,19,18–34,Female,2026-07-12,2026-07-17,General Medicine,Elective,Commercial,5,10117.46,Home,0
+E0307,P0055,27,18–34,Female,2026-07-13,2026-07-15,General Medicine,Elective,Medicare,2,2447.86,Home,0
+E0308,P0124,44,35–49,Female,2026-07-13,2026-07-19,General Medicine,Emergency,Medicare,6,6373.30,Home,0
+E0309,P0199,33,18–34,Female,2026-07-14,2026-07-17,General Medicine,Elective,Self-pay,3,4009.64,Home Health,0
+E0310,P0214,41,35–49,Male,2026-07-14,2026-07-24,Cardiology,Emergency,Medicare,10,17659.01,Home Health,0
+E0311,P0343,83,65+,Female,2026-07-14,2026-07-23,General Medicine,Urgent,Self-pay,9,11556.57,Home,0
+E0312,P0014,52,50–64,Female,2026-07-15,2026-07-19,Gastroenterology,Emergency,Medicaid,4,6978.34,Home,0
+E0313,P0348,82,65+,Female,2026-07-16,2026-07-30,Orthopedics,Emergency,Commercial,14,19670.78,Home,0
+E0314,P0351,35,35–49,Female,2026-07-16,2026-07-19,Neurology,Elective,Medicare,3,5604.91,Home,0
+E0315,P0060,34,18–34,Female,2026-07-17,2026-07-20,Cardiology,Elective,Commercial,3,6830.26,Home,0
+E0316,P0318,52,50–64,Female,2026-07-17,2026-07-22,Cardiology,Elective,Commercial,5,10414.57,Rehabilitation,0
+E0317,P0063,20,18–34,Male,2026-07-18,2026-07-21,Pulmonology,Emergency,Medicaid,3,5355.03,Home,0
+E0318,P0232,22,18–34,Female,2026-07-18,2026-07-22,Cardiology,Emergency,Commercial,4,9378.50,Rehabilitation,0
+E0319,P0266,23,18–34,Male,2026-07-18,2026-07-22,General Medicine,Elective,Medicare,4,5003.90,Home,0
+E0320,P0311,55,50–64,Male,2026-07-18,2026-07-23,Cardiology,Emergency,Medicare,5,11785.65,Home,0
+E0321,P0149,41,35–49,Male,2026-07-19,2026-07-23,General Medicine,Emergency,Commercial,4,4690.53,Home,0
+E0322,P0219,52,50–64,Female,2026-07-20,2026-07-23,Oncology,Elective,Medicaid,3,7010.05,Home,0
+E0323,P0084,76,65+,Female,2026-07-21,2026-08-01,General Medicine,Emergency,Medicare,11,19653.20,Home,0
+E0324,P0245,64,50–64,Male,2026-07-21,2026-07-29,General Medicine,Emergency,Medicare,8,13804.95,Home,0
+E0325,P0037,79,65+,Male,2026-07-22,2026-07-31,Orthopedics,Elective,Commercial,9,13763.22,Home,1
+E0326,P0074,42,35–49,Female,2026-07-23,2026-07-29,Neurology,Emergency,Commercial,6,10986.42,Home Health,0
+E0327,P0284,65,65+,Female,2026-07-23,2026-08-02,Cardiology,Emergency,Medicaid,10,16357.90,Skilled Nursing Facility,0
+E0328,P0072,48,35–49,Female,2026-07-24,2026-07-26,General Medicine,Elective,Medicare,2,5338.88,Skilled Nursing Facility,0
+E0329,P0260,24,18–34,Male,2026-07-24,2026-07-26,Cardiology,Emergency,Medicaid,2,6562.35,Skilled Nursing Facility,0
+E0330,P0354,43,35–49,Female,2026-07-24,2026-07-28,Cardiology,Emergency,Commercial,4,8114.49,Home,0
+E0331,P0164,46,35–49,Female,2026-07-26,2026-07-29,General Medicine,Elective,Self-pay,3,4883.53,Rehabilitation,0
+E0332,P0391,35,35–49,Female,2026-07-26,2026-07-29,Gastroenterology,Emergency,Medicaid,3,6499.38,Home,0
+E0333,P0083,32,18–34,Male,2026-07-27,2026-08-05,Neurology,Urgent,Medicare,9,12019.37,Home,0
+E0334,P0022,37,35–49,Female,2026-07-28,2026-07-29,Orthopedics,Elective,Medicaid,1,4986.05,Home Health,1
+E0335,P0011,51,50–64,Male,2026-07-29,2026-07-30,Cardiology,Emergency,Medicaid,1,3849.05,Home,1
+E0336,P0220,58,50–64,Female,2026-07-29,2026-08-08,Orthopedics,Emergency,Commercial,10,11272.61,Rehabilitation,0
+E0337,P0025,90,65+,Female,2026-07-30,2026-08-10,Gastroenterology,Elective,Medicare,11,20730.57,Home,1
+E0338,P0035,49,35–49,Male,2026-07-30,2026-08-02,Cardiology,Urgent,Medicare,3,8501.85,Home,1
+E0339,P0176,34,18–34,Female,2026-07-30,2026-07-31,Gastroenterology,Elective,Medicare,1,3238.18,Home Health,0
+E0340,P0190,90,65+,Female,2026-07-30,2026-07-31,Oncology,Elective,Commercial,1,4866.85,Home,0
+E0341,P0109,76,65+,Female,2026-07-31,2026-08-02,Orthopedics,Emergency,Medicare,2,5663.82,Home,0
+E0342,P0288,56,50–64,Male,2026-07-31,2026-08-05,General Medicine,Elective,Commercial,5,6288.77,Home,0
+E0343,P0330,22,18–34,Female,2026-07-31,2026-08-04,General Medicine,Urgent,Medicaid,4,7948.28,Home,0
+E0344,P0031,26,18–34,Male,2026-08-01,2026-08-08,General Medicine,Urgent,Commercial,7,7034.18,Home,0
+E0345,P0030,39,35–49,Female,2026-08-02,2026-08-07,Orthopedics,Elective,Medicare,5,10926.61,Home,0
+E0346,P0052,76,65+,Female,2026-08-02,2026-08-07,Cardiology,Elective,Medicaid,5,9604.83,Skilled Nursing Facility,0
+E0347,P0061,46,35–49,Female,2026-08-02,2026-08-08,Orthopedics,Emergency,Commercial,6,12352.31,Home,0
+E0348,P0102,56,50–64,Female,2026-08-02,2026-08-05,Orthopedics,Elective,Medicaid,3,7055.61,Home,0
+E0349,P0070,39,35–49,Male,2026-08-03,2026-08-04,Orthopedics,Elective,Commercial,1,3594.78,Home,0
+E0350,P0151,58,50–64,Female,2026-08-03,2026-08-08,Gastroenterology,Elective,Commercial,5,9810.75,Home,0
+E0351,P0005,70,65+,Male,2026-08-04,2026-08-06,Oncology,Emergency,Commercial,2,6216.24,Rehabilitation,0
+E0352,P0198,44,35–49,Male,2026-08-04,2026-08-10,Gastroenterology,Urgent,Medicare,6,5640.72,Home,0
+E0353,P0058,84,65+,Male,2026-08-05,2026-08-13,Cardiology,Emergency,Medicare,8,13133.26,Home,0
+E0354,P0099,36,35–49,Female,2026-08-05,2026-08-10,Cardiology,Emergency,Medicare,5,9079.81,Home Health,0
+E0355,P0023,25,18–34,Female,2026-08-06,2026-08-10,Orthopedics,Urgent,Commercial,4,6308.62,Home,0
+E0356,P0347,25,18–34,Male,2026-08-07,2026-08-17,Cardiology,Elective,Medicaid,10,16877.56,Home,0
+E0357,P0050,19,18–34,Female,2026-08-08,2026-08-12,Neurology,Urgent,Commercial,4,6075.81,Home,1
+E0358,P0005,70,65+,Male,2026-08-09,2026-08-12,General Medicine,Elective,Commercial,3,5615.52,Home,1
+E0359,P0078,54,50–64,Female,2026-08-09,2026-08-11,Orthopedics,Emergency,Commercial,2,5900.87,Home,0
+E0360,P0080,52,50–64,Female,2026-08-09,2026-08-14,Pulmonology,Emergency,Medicare,5,7877.82,Home,0
+E0361,P0184,64,50–64,Male,2026-08-09,2026-08-11,Gastroenterology,Urgent,Self-pay,2,4854.84,Home,0
+E0362,P0278,50,50–64,Male,2026-08-09,2026-08-14,General Medicine,Urgent,Commercial,5,10451.69,Home,0
+E0363,P0014,52,50–64,Female,2026-08-11,2026-08-16,General Medicine,Urgent,Medicaid,5,5275.49,Home,1
+E0364,P0189,33,18–34,Female,2026-08-12,2026-08-15,Pulmonology,Elective,Medicare,3,3958.74,Home,0
+E0365,P0273,79,65+,Female,2026-08-12,2026-08-17,General Medicine,Elective,Commercial,5,4329.29,Rehabilitation,0
+E0366,P0277,69,65+,Male,2026-08-13,2026-08-27,General Medicine,Urgent,Medicare,14,17813.88,Home,0
+E0367,P0023,25,18–34,Female,2026-08-14,2026-08-17,Neurology,Urgent,Commercial,3,4538.63,Rehabilitation,1
+E0368,P0093,56,50–64,Female,2026-08-14,2026-08-23,Oncology,Emergency,Medicare,9,13757.82,Home,0
+E0369,P0108,63,50–64,Female,2026-08-14,2026-08-23,General Medicine,Urgent,Self-pay,9,13826.15,Home,0
+E0370,P0118,57,50–64,Male,2026-08-14,2026-08-18,Oncology,Urgent,Commercial,4,6771.18,Home,0
+E0371,P0388,75,65+,Female,2026-08-14,2026-08-19,Pulmonology,Emergency,Commercial,5,8468.91,Rehabilitation,0
+E0372,P0283,30,18–34,Female,2026-08-15,2026-08-25,General Medicine,Elective,Commercial,10,8747.65,Home,0
+E0373,P0310,49,35–49,Female,2026-08-18,2026-08-20,Cardiology,Emergency,Medicaid,2,4306.65,Home,0
+E0374,P0287,81,65+,Female,2026-08-21,2026-08-25,Cardiology,Urgent,Medicare,4,9709.34,Home,0
+E0375,P0160,56,50–64,Male,2026-08-22,2026-08-30,General Medicine,Emergency,Commercial,8,13923.01,Rehabilitation,0
+E0376,P0333,64,50–64,Male,2026-08-22,2026-08-25,Oncology,Elective,Medicaid,3,8489.00,Home,0
+E0377,P0366,68,65+,Male,2026-08-22,2026-08-30,General Medicine,Elective,Commercial,8,10774.96,Home,0
+E0378,P0399,87,65+,Male,2026-08-22,2026-08-23,General Medicine,Emergency,Commercial,1,2750.15,Home,0
+E0379,P0086,88,65+,Male,2026-08-23,2026-08-27,Cardiology,Urgent,Medicaid,4,8956.27,Home,0
+E0380,P0148,83,65+,Male,2026-08-23,2026-08-30,General Medicine,Elective,Medicare,7,11192.67,Home,0
+E0381,P0212,39,35–49,Male,2026-08-23,2026-09-06,General Medicine,Urgent,Commercial,14,23158.71,Skilled Nursing Facility,0
+E0382,P0312,40,35–49,Male,2026-08-23,2026-08-24,General Medicine,Emergency,Medicare,1,2050.44,Home,0
+E0383,P0402,18,18–34,Male,2026-08-23,2026-08-29,Gastroenterology,Emergency,Medicaid,6,10234.40,Skilled Nursing Facility,0
+E0384,P0265,67,65+,Female,2026-08-24,2026-08-29,Orthopedics,Emergency,Self-pay,5,7967.42,Home,0
+E0385,P0031,26,18–34,Male,2026-08-25,2026-09-01,General Medicine,Urgent,Commercial,7,5765.88,Home,1
+E0386,P0076,34,18–34,Male,2026-08-25,2026-09-01,Gastroenterology,Emergency,Medicaid,7,13750.69,Home,0
+E0387,P0141,39,35–49,Male,2026-08-25,2026-09-03,Orthopedics,Elective,Medicare,9,12789.26,Rehabilitation,0
+E0388,P0137,32,18–34,Other/Not specified,2026-08-26,2026-08-28,General Medicine,Emergency,Medicare,2,2895.40,Home,0
+E0389,P0073,78,65+,Male,2026-08-27,2026-09-10,Neurology,Elective,Medicaid,14,15201.81,Home,0
+E0390,P0072,48,35–49,Female,2026-08-30,2026-09-05,Oncology,Emergency,Medicare,6,7648.09,Home,0
+E0391,P0074,42,35–49,Female,2026-08-31,2026-09-05,General Medicine,Emergency,Commercial,5,5018.37,Home,0
+E0392,P0173,66,65+,Male,2026-08-31,2026-09-07,Cardiology,Urgent,Commercial,7,13951.84,Home,0
+E0393,P0225,29,18–34,Male,2026-08-31,2026-09-09,Cardiology,Elective,Commercial,9,12091.71,Home,0
+E0394,P0339,27,18–34,Female,2026-08-31,2026-09-02,General Medicine,Emergency,Medicaid,2,3109.28,Home,0
+E0395,P0400,43,35–49,Male,2026-09-01,2026-09-08,Pulmonology,Emergency,Commercial,7,11950.25,Home Health,0
+E0396,P0331,42,35–49,Male,2026-09-04,2026-09-10,Neurology,Urgent,Medicare,6,8618.39,Rehabilitation,0
+E0397,P0030,39,35–49,Female,2026-09-05,2026-09-12,General Medicine,Emergency,Medicare,7,11440.24,Home,1
+E0398,P0353,87,65+,Male,2026-09-05,2026-09-10,Cardiology,Emergency,Medicaid,5,9599.71,Rehabilitation,0
+E0399,P0230,79,65+,Female,2026-09-06,2026-09-07,General Medicine,Elective,Commercial,1,2137.02,Skilled Nursing Facility,0
+E0400,P0323,34,18–34,Female,2026-09-06,2026-09-12,General Medicine,Elective,Medicare,6,5171.97,Rehabilitation,0
+E0401,P0167,47,35–49,Female,2026-09-08,2026-09-14,Orthopedics,Elective,Medicaid,6,10457.34,Skilled Nursing Facility,0
+E0402,P0252,38,35–49,Female,2026-09-08,2026-09-19,General Medicine,Elective,Medicare,11,7629.78,Home,0
+E0403,P0271,47,35–49,Male,2026-09-08,2026-09-09,General Medicine,Emergency,Medicare,1,2610.95,Home,0
+E0404,P0060,34,18–34,Female,2026-09-11,2026-09-18,Pulmonology,Elective,Commercial,7,10240.26,Home,0
+E0405,P0096,33,18–34,Male,2026-09-11,2026-09-15,Cardiology,Emergency,Commercial,4,7135.54,Skilled Nursing Facility,0
+E0406,P0390,45,35–49,Female,2026-09-12,2026-09-20,Gastroenterology,Elective,Medicare,8,15404.56,Home,0
+E0407,P0394,29,18–34,Male,2026-09-12,2026-09-15,Orthopedics,Urgent,Commercial,3,7392.39,Rehabilitation,0
+E0408,P0290,83,65+,Male,2026-09-13,2026-09-14,General Medicine,Emergency,Self-pay,1,2033.49,Home Health,0
+E0409,P0207,69,65+,Female,2026-09-15,2026-09-16,Neurology,Elective,Medicaid,1,3451.50,Home,0
+E0410,P0194,44,35–49,Female,2026-09-16,2026-09-18,Gastroenterology,Urgent,Commercial,2,5664.08,Home,0
+E0411,P0161,19,18–34,Male,2026-09-17,2026-09-29,Neurology,Urgent,Commercial,12,13426.71,Home,0
+E0412,P0181,40,35–49,Male,2026-09-18,2026-09-24,General Medicine,Emergency,Medicare,6,8341.87,Home,0
+E0413,P0365,87,65+,Female,2026-09-18,2026-10-02,Pulmonology,Emergency,Medicare,14,19474.02,Skilled Nursing Facility,0
+E0414,P0217,88,65+,Male,2026-09-20,2026-09-23,Cardiology,Elective,Commercial,3,7469.69,Home,0
+E0415,P0325,72,65+,Female,2026-09-20,2026-09-25,Cardiology,Emergency,Medicare,5,10770.93,Home,0
+E0416,P0223,58,50–64,Female,2026-09-21,2026-09-23,Oncology,Emergency,Medicare,2,6481.23,Home,0
+E0417,P0250,78,65+,Male,2026-09-21,2026-09-25,General Medicine,Emergency,Commercial,4,7606.01,Home,0
+E0418,P0410,62,50–64,Female,2026-09-25,2026-10-01,Orthopedics,Elective,Medicare,6,8248.57,Rehabilitation,0
+E0419,P0082,32,18–34,Male,2026-09-26,2026-09-30,General Medicine,Elective,Commercial,4,7982.18,Home,0
+E0420,P0293,49,35–49,Male,2026-09-26,2026-09-30,Cardiology,Elective,Commercial,4,8147.82,Home Health,0
+E0421,P0195,80,65+,Female,2026-09-28,2026-10-02,Neurology,Elective,Medicaid,4,5050.07,Home,0
+E0422,P0418,34,18–34,Male,2026-09-28,2026-10-12,Neurology,Urgent,Medicare,14,19491.80,Home,0
+E0423,P0314,74,65+,Female,2026-09-30,2026-10-04,Neurology,Urgent,Commercial,4,10013.91,Home,0
+E0424,P0346,65,65+,Male,2026-10-02,2026-10-14,Orthopedics,Urgent,Self-pay,12,16296.75,Home,0
+E0425,P0375,24,18–34,Female,2026-10-04,2026-10-15,Neurology,Elective,Commercial,11,10038.18,Rehabilitation,0
+E0426,P0411,74,65+,Male,2026-10-04,2026-10-08,General Medicine,Emergency,Medicare,4,8294.74,Home,0
+E0427,P0132,53,50–64,Male,2026-10-05,2026-10-09,Cardiology,Urgent,Commercial,4,5743.82,Home,0
+E0428,P0359,87,65+,Female,2026-10-06,2026-10-13,Neurology,Elective,Commercial,7,8883.21,Home Health,0
+E0429,P0058,84,65+,Male,2026-10-07,2026-10-12,General Medicine,Elective,Medicare,5,10314.94,Home,0
+E0430,P0306,19,18–34,Female,2026-10-07,2026-10-12,Cardiology,Emergency,Medicare,5,6248.03,Home,0
+E0431,P0227,41,35–49,Male,2026-10-08,2026-10-12,Pulmonology,Urgent,Medicaid,4,8003.56,Rehabilitation,0
+E0432,P0257,36,35–49,Male,2026-10-08,2026-10-15,General Medicine,Elective,Medicare,7,6123.84,Home,0
+E0433,P0239,67,65+,Male,2026-10-12,2026-10-15,Cardiology,Urgent,Commercial,3,6410.94,Home Health,0
+E0434,P0061,46,35–49,Female,2026-10-13,2026-10-17,General Medicine,Elective,Commercial,4,7349.52,Home,0
+E0435,P0169,24,18–34,Male,2026-10-13,2026-10-18,Gastroenterology,Elective,Medicare,5,7493.44,Home,0
+E0436,P0386,49,35–49,Female,2026-10-14,2026-10-17,Oncology,Elective,Medicare,3,5371.46,Home,0
+E0437,P0078,54,50–64,Female,2026-10-16,2026-10-22,Orthopedics,Urgent,Commercial,6,13425.02,Skilled Nursing Facility,0
+E0438,P0264,49,35–49,Male,2026-10-18,2026-10-22,Gastroenterology,Emergency,Commercial,4,8794.33,Home,0
+E0439,P0324,20,18–34,Male,2026-10-19,2026-10-21,Pulmonology,Elective,Medicare,2,4561.21,Rehabilitation,0
+E0440,P0364,65,65+,Male,2026-10-19,2026-10-23,Orthopedics,Urgent,Medicare,4,6967.42,Home,0
+E0441,P0381,86,65+,Female,2026-10-20,2026-10-25,General Medicine,Elective,Medicare,5,9631.14,Skilled Nursing Facility,0
+E0442,P0179,60,50–64,Female,2026-10-22,2026-10-26,Neurology,Elective,Medicare,4,5842.33,Home,0
+E0443,P0291,69,65+,Female,2026-10-22,2026-10-26,Pulmonology,Elective,Medicare,4,7864.79,Home,0
+E0444,P0122,81,65+,Female,2026-10-23,2026-10-24,General Medicine,Emergency,Self-pay,1,2769.37,Home,0
+E0445,P0256,75,65+,Male,2026-10-23,2026-10-30,Cardiology,Emergency,Medicare,7,11782.51,Home,0
+E0446,P0403,68,65+,Female,2026-10-23,2026-10-29,Oncology,Urgent,Self-pay,6,9663.03,Home,0
+E0447,P0409,22,18–34,Female,2026-10-24,2026-10-28,General Medicine,Emergency,Commercial,4,4849.51,Home,0
+E0448,P0200,31,18–34,Female,2026-10-27,2026-10-30,General Medicine,Urgent,Commercial,3,6754.08,Home,0
+E0449,P0407,27,18–34,Male,2026-10-27,2026-11-01,Cardiology,Emergency,Commercial,5,9244.62,Home,0
+E0450,P0420,60,50–64,Female,2026-10-27,2026-10-30,Gastroenterology,Emergency,Medicare,3,7201.85,Home,0
+E0451,P0246,54,50–64,Other/Not specified,2026-10-28,2026-10-31,Neurology,Elective,Medicaid,3,4207.99,Home,0
+E0452,P0213,46,35–49,Female,2026-10-29,2026-11-04,Cardiology,Emergency,Medicare,6,7570.66,Home,0
+E0453,P0304,34,18–34,Female,2026-10-31,2026-11-08,Orthopedics,Emergency,Commercial,8,8670.19,Rehabilitation,0
+E0454,P0210,56,50–64,Male,2026-11-03,2026-11-05,Oncology,Emergency,Commercial,2,5809.14,Home,0
+E0455,P0384,51,50–64,Male,2026-11-03,2026-11-06,Cardiology,Urgent,Medicare,3,6403.24,Home,0
+E0456,P0327,67,65+,Female,2026-11-05,2026-11-17,Neurology,Urgent,Commercial,12,19533.67,Home,0
+E0457,P0276,89,65+,Male,2026-11-06,2026-11-07,General Medicine,Urgent,Self-pay,1,3072.65,Home,0
+E0458,P0158,87,65+,Female,2026-11-07,2026-11-17,Cardiology,Emergency,Commercial,10,8913.11,Home,0
+E0459,P0360,81,65+,Male,2026-11-09,2026-11-15,Orthopedics,Emergency,Commercial,6,9480.26,Home Health,0
+E0460,P0313,61,50–64,Male,2026-11-10,2026-11-15,Orthopedics,Urgent,Medicare,5,10656.19,Home,0
+E0461,P0372,84,65+,Male,2026-11-10,2026-11-13,Neurology,Elective,Commercial,3,4902.70,Home,0
+E0462,P0150,74,65+,Male,2026-11-11,2026-11-15,Orthopedics,Elective,Commercial,4,5775.18,Rehabilitation,0
+E0463,P0211,50,50–64,Female,2026-11-12,2026-11-26,Cardiology,Elective,Commercial,14,17150.74,Home,0
+E0464,P0094,90,65+,Female,2026-11-13,2026-11-18,Gastroenterology,Elective,Commercial,5,9133.78,Home,0
+E0465,P0253,31,18–34,Male,2026-11-14,2026-11-15,Cardiology,Elective,Medicaid,1,4272.04,Skilled Nursing Facility,0
+E0466,P0216,42,35–49,Female,2026-11-15,2026-11-18,Neurology,Urgent,Commercial,3,5520.63,Home,0
+E0467,P0095,77,65+,Male,2026-11-16,2026-11-19,Neurology,Emergency,Commercial,3,7887.46,Home,0
+E0468,P0170,41,35–49,Female,2026-11-16,2026-11-19,Cardiology,Elective,Medicare,3,8258.66,Home,0
+E0469,P0231,56,50–64,Female,2026-11-16,2026-11-26,Gastroenterology,Elective,Medicare,10,8108.45,Skilled Nursing Facility,0
+E0470,P0270,60,50–64,Male,2026-11-16,2026-11-17,Cardiology,Elective,Medicare,1,4092.74,Home,0
+E0471,P0206,33,18–34,Female,2026-11-17,2026-11-21,Cardiology,Emergency,Commercial,4,5857.76,Home,0
+E0472,P0401,62,50–64,Male,2026-11-17,2026-11-27,Gastroenterology,Emergency,Medicare,10,11836.10,Home Health,0
+E0473,P0089,62,50–64,Female,2026-11-18,2026-11-30,General Medicine,Urgent,Commercial,12,8742.49,Home,0
+E0474,P0240,28,18–34,Male,2026-11-18,2026-11-25,General Medicine,Emergency,Medicaid,7,10723.48,Home,0
+E0475,P0362,30,18–34,Male,2026-11-18,2026-11-22,Gastroenterology,Emergency,Medicaid,4,7592.38,Rehabilitation,0
+E0476,P0090,74,65+,Female,2026-11-20,2026-11-22,Neurology,Elective,Medicare,2,4813.48,Home,0
+E0477,P0295,34,18–34,Male,2026-11-20,2026-11-23,Cardiology,Elective,Commercial,3,6985.10,Home,0
+E0478,P0299,35,35–49,Male,2026-11-22,2026-11-27,General Medicine,Emergency,Commercial,5,6807.73,Home,0
+E0479,P0115,44,35–49,Male,2026-11-23,2026-12-04,General Medicine,Elective,Medicaid,11,13129.17,Home,0
+E0480,P0121,36,35–49,Male,2026-11-24,2026-11-29,Gastroenterology,Emergency,Medicaid,5,6919.72,Home Health,0
+E0481,P0303,67,65+,Male,2026-11-24,2026-11-28,Oncology,Urgent,Commercial,4,7545.09,Home,0
+E0482,P0087,90,65+,Female,2026-11-26,2026-11-28,General Medicine,Emergency,Medicaid,2,4670.37,Rehabilitation,0
+E0483,P0139,52,50–64,Female,2026-11-26,2026-11-28,Neurology,Emergency,Commercial,2,4744.40,Home,0
+E0484,P0236,84,65+,Female,2026-11-27,2026-12-07,Gastroenterology,Emergency,Medicare,10,12594.60,Skilled Nursing Facility,0
+E0485,P0345,19,18–34,Male,2026-11-28,2026-12-05,Orthopedics,Urgent,Commercial,7,10036.52,Home,0
+E0486,P0218,50,50–64,Male,2026-11-30,2026-12-07,Orthopedics,Emergency,Self-pay,7,13738.09,Home,0
+E0487,P0405,38,35–49,Male,2026-11-30,2026-12-11,Orthopedics,Emergency,Commercial,11,18342.62,Home,0
+E0488,P0317,35,35–49,Male,2026-12-01,2026-12-05,General Medicine,Emergency,Medicare,4,7436.19,Home,0
+E0489,P0178,26,18–34,Male,2026-12-02,2026-12-04,General Medicine,Elective,Commercial,2,3445.99,Home,0
+E0490,P0416,73,65+,Female,2026-12-03,2026-12-07,General Medicine,Emergency,Medicare,4,7238.60,Home,0
+E0491,P0352,27,18–34,Male,2026-12-04,2026-12-07,General Medicine,Emergency,Medicaid,3,6718.19,Rehabilitation,0
+E0492,P0130,50,50–64,Female,2026-12-05,2026-12-06,Cardiology,Elective,Medicaid,1,4457.38,Home,0
+E0493,P0319,84,65+,Female,2026-12-06,2026-12-17,Oncology,Urgent,Commercial,11,15816.73,Home,0
+E0494,P0342,89,65+,Female,2026-12-07,2026-12-10,Pulmonology,Emergency,Commercial,3,7052.01,Home,0
+E0495,P0165,29,18–34,Male,2026-12-10,2026-12-16,Neurology,Emergency,Medicare,6,12188.51,Rehabilitation,0
+E0496,P0419,56,50–64,Male,2026-12-10,2026-12-20,Pulmonology,Urgent,Commercial,10,11900.02,Home,0
+E0497,P0368,89,65+,Male,2026-12-11,2026-12-12,Oncology,Elective,Self-pay,1,5091.18,Home,0
+E0498,P0415,29,18–34,Female,2026-12-11,2026-12-15,General Medicine,Elective,Commercial,4,3859.44,Home,0
+E0499,P0235,45,35–49,Female,2026-12-14,2026-12-17,Orthopedics,Elective,Commercial,3,4942.25,Home,0
+E0500,P0166,26,18–34,Female,2026-12-16,2026-12-19,General Medicine,Emergency,Medicare,3,3150.86,Home,0
