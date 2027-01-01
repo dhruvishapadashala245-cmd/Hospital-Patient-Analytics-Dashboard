@@ -12,11 +12,11 @@ This two-page Power BI report explores hospital admissions, patient utilization,
 
 ### Hospital Overview
 
-![Hospital Overview dashboard](Screenshots/Hospital_Overview.png)
+![Hospital Overview](Screenshot%202026-12-31%20190717.png)
 
 ### Key Insights & Recommendations
 
-![Key Insights and Recommendations](Screenshots/Key_Insights.png)
+![Key Insights and Recommendations](Screenshot%202026-12-31%20190732.png)
 
 ## Dataset
 
